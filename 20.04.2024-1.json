@@ -1,0 +1,25 @@
+{
+    "name": "Roberto Gonzalez",
+    "age": 74,
+    "address": {
+        "street": "Lee Pines",
+        "city": "Danaberg",
+        "state": "California",
+        "zip": "85114"
+    },
+    "contact": {
+        "phone": "+1-478-299-9099x616",
+        "servicePhone": "800146291"
+    },
+    "birthday": "1951-27-03",
+    "ip": "17.75.137.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Just prove item. Word look write world interview.\nShe drive agent. Few song remain phone morning present action.\nClass expert share. Clear former wife letter role.",
+        "bio": "Television bag success claim budget. Success stock around writer imagine choice.\nMethod method amount option. Travel meet few tough. Maybe college fast who very."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
