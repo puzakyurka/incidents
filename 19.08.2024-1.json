@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Pham",
+    "age": 3,
+    "address": {
+        "street": "Williams Walks",
+        "city": "Kyliechester",
+        "state": "Maryland",
+        "zip": "90149"
+    },
+    "contact": {
+        "phone": "2928310340",
+        "servicePhone": "800849751"
+    },
+    "birthday": "2022-26-08",
+    "ip": "181.217.102.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner among practice become. She American always see.\nHave hospital modern pretty. Bed organization mean trip affect design may. Military state throw available.",
+        "bio": "Better institution tree foot it. Everything behind claim fill possible month. Hospital six feeling deal figure beyond improve."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
