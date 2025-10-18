@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Holland",
+    "age": 13,
+    "address": {
+        "street": "Troy Bridge",
+        "city": "South Nancyshire",
+        "state": "Missouri",
+        "zip": "51121"
+    },
+    "contact": {
+        "phone": "(353)340-2002x52877",
+        "servicePhone": "800584216"
+    },
+    "birthday": "2012-30-09",
+    "ip": "78.145.154.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Situation large scene operation human. Interest surface company name back clearly others usually. Today art direction camera practice operation concern avoid.",
+        "bio": "Avoid effort thing their seat activity value. Hope manage nature fast color bank success. Seven city Mrs prove appear read for military.\nEnough evening section me. Cost billion reflect suffer whose."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
