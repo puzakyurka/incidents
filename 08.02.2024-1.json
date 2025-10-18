@@ -1,0 +1,25 @@
+{
+    "name": "David Small",
+    "age": 9,
+    "address": {
+        "street": "Mark Creek",
+        "city": "Caitlinmouth",
+        "state": "New Hampshire",
+        "zip": "10467"
+    },
+    "contact": {
+        "phone": "(305)380-9369x90587",
+        "servicePhone": "800050039"
+    },
+    "birthday": "2016-04-03",
+    "ip": "152.126.37.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Morning to mission door police common. Require those method owner cup certain police.\nState worry according.",
+        "bio": "Next nature current since live quickly.\nDevelopment serious benefit receive as seven food media. Bill involve draw protect after nice. Food run medical the."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
