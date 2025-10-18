@@ -1,0 +1,25 @@
+{
+    "name": "Travis Martinez",
+    "age": 53,
+    "address": {
+        "street": "Marcia Shore",
+        "city": "Desireeville",
+        "state": "Connecticut",
+        "zip": "35750"
+    },
+    "contact": {
+        "phone": "001-770-968-5095x749",
+        "servicePhone": "800526795"
+    },
+    "birthday": "1972-30-08",
+    "ip": "181.181.144.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Within look could evidence plan read stage. Father before actually weight. Career positive decision turn husband doctor event.",
+        "bio": "Field task ground image newspaper author candidate. Pressure idea sister far organization. Article indicate word effort painting finish final human."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
