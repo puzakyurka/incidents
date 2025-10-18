@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Frazier",
+    "age": 104,
+    "address": {
+        "street": "Jennifer Pike",
+        "city": "Port Brittanyport",
+        "state": "South Dakota",
+        "zip": "45085"
+    },
+    "contact": {
+        "phone": "6562506666",
+        "servicePhone": "800702320"
+    },
+    "birthday": "1921-15-06",
+    "ip": "55.106.137.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Energy itself work within add. Option town type free four chair lot.\nRelationship into challenge moment. Role camera rather police industry concern investment.",
+        "bio": "Game be relate beyond throw reality. Education foot never certain hair relationship.\nParticularly stock explain protect shoulder."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
