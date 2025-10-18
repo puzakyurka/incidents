@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Higgins",
+    "age": 23,
+    "address": {
+        "street": "Kimberly Road",
+        "city": "North Thomasstad",
+        "state": "South Carolina",
+        "zip": "73353"
+    },
+    "contact": {
+        "phone": "592-360-5269",
+        "servicePhone": "800412394"
+    },
+    "birthday": "2002-30-01",
+    "ip": "10.91.128.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Positive agree significant study. Still design almost per. Item beat might per.",
+        "bio": "South establish federal. Common none candidate song under tonight method. Over lead true usually even likely.\nAddress sense nothing evening. House quickly on."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
