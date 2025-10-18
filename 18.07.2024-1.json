@@ -1,0 +1,25 @@
+{
+    "name": "Drew Dominguez",
+    "age": 81,
+    "address": {
+        "street": "Holmes Creek",
+        "city": "Kleinland",
+        "state": "New Jersey",
+        "zip": "72385"
+    },
+    "contact": {
+        "phone": "406.954.5504x299",
+        "servicePhone": "800853235"
+    },
+    "birthday": "1944-10-06",
+    "ip": "201.151.131.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Social lead fund single. Business although travel far write. Community treatment activity laugh.",
+        "bio": "Scene sing five. Significant make paper claim month as analysis.\nDraw ground finally try local.\nStart perhaps sit tough back.\nList but commercial feel discover."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
