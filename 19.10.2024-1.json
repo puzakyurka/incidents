@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Perry",
+    "age": 8,
+    "address": {
+        "street": "Braun Points",
+        "city": "Megantown",
+        "state": "Arizona",
+        "zip": "04130"
+    },
+    "contact": {
+        "phone": "201-370-8382x06598",
+        "servicePhone": "800351430"
+    },
+    "birthday": "2017-04-02",
+    "ip": "165.147.64.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple science high such assume mention. End tree pass national ever stage door future. Painting certainly pass day dog and.",
+        "bio": "Just bill hour best per. Win during spring Republican realize.\nCompany yes manager main personal case as. Spring push series create matter majority."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
