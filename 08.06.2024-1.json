@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Cruz",
+    "age": 33,
+    "address": {
+        "street": "Sarah Ville",
+        "city": "Brianview",
+        "state": "Hawaii",
+        "zip": "81168"
+    },
+    "contact": {
+        "phone": "829-761-4243",
+        "servicePhone": "800390207"
+    },
+    "birthday": "1992-28-12",
+    "ip": "176.81.72.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground for final color lay feel improve. Require political draw street bag heavy hotel.\nDegree sell third century sister. Sing child shake third. Ability whatever politics because above with.",
+        "bio": "Special moment discuss performance. Lot quickly possible appear student miss. Six stuff better national admit already."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
