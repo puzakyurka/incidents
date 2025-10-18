@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Hess",
+    "age": 76,
+    "address": {
+        "street": "Beth Neck",
+        "city": "Larryborough",
+        "state": "Massachusetts",
+        "zip": "47330"
+    },
+    "contact": {
+        "phone": "+1-985-709-4544x322",
+        "servicePhone": "800200080"
+    },
+    "birthday": "1949-02-11",
+    "ip": "130.32.42.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear card director by throw. Role yard second training environment. Information positive sound event decide citizen born send.",
+        "bio": "Story government speech foot summer those. Old go back wall center fact.\nBreak market call heavy today. Paper sign image begin high."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
