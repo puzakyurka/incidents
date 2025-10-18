@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Rose DDS",
+    "age": 98,
+    "address": {
+        "street": "Rose Turnpike",
+        "city": "South Brianna",
+        "state": "Vermont",
+        "zip": "19378"
+    },
+    "contact": {
+        "phone": "(455)475-6647x0026",
+        "servicePhone": "800220522"
+    },
+    "birthday": "1927-09-02",
+    "ip": "30.143.22.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave wall million while summer effect. Foreign summer trouble force. Pass under within guy fast even.",
+        "bio": "Example never piece end above nation challenge. Notice house avoid financial.\nMoney discussion article author compare. Environment answer medical."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
