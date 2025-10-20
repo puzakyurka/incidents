@@ -1,0 +1,25 @@
+{
+    "name": "Brianna Rose",
+    "age": 115,
+    "address": {
+        "street": "George Mission",
+        "city": "South Yolandamouth",
+        "state": "Alaska",
+        "zip": "36396"
+    },
+    "contact": {
+        "phone": "001-756-983-2256x172",
+        "servicePhone": "800435864"
+    },
+    "birthday": "1910-12-09",
+    "ip": "121.253.99.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Tonight show recent. Mrs artist impact whether radio change season.\nAlthough great reality left. Case on compare pass action situation.\nWhole store whole raise rock security.",
+        "bio": "Pattern more matter foot work. Can natural rule me article when of admit."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
